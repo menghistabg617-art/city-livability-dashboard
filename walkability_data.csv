@@ -1,0 +1,110 @@
+City,Walk Score,Walk Description,Transit Score,Transit Description,Bike Score,Bike Description,Status
+New York,100.0,Walker's Paradise,,,88.0,Very Bikeable,1
+San Francisco,99.0,Walker's Paradise,,,75.0,Very Bikeable,1
+Honolulu,93.0,Walker's Paradise,,,83.0,Very Bikeable,1
+Anchorage,87.0,Very Walkable,,,78.0,Very Bikeable,1
+Brooklyn,96.0,Walker's Paradise,,,65.0,Bikeable,1
+Washington,74.0,Very Walkable,,,74.0,Very Bikeable,1
+Santa Rosa,99.0,Walker's Paradise,,,78.0,Very Bikeable,1
+Charleston,98.0,Walker's Paradise,,,75.0,Very Bikeable,1
+Bellevue,94.0,Walker's Paradise,,,56.0,Bikeable,1
+Seattle,97.0,Walker's Paradise,,,66.0,Bikeable,1
+Berkeley,99.0,Walker's Paradise,,,100.0,Biker's Paradise,1
+Jersey City,100.0,Walker's Paradise,,,80.0,Very Bikeable,1
+Oakland,100.0,Walker's Paradise,,,89.0,Very Bikeable,1
+Boston,99.0,Walker's Paradise,,,85.0,Very Bikeable,1
+Hartford,80.0,Very Walkable,,,55.0,Bikeable,1
+Albany,94.0,Walker's Paradise,,,52.0,Bikeable,1
+Philadelphia,100.0,Walker's Paradise,,,77.0,Very Bikeable,1
+Irvine,54.0,Somewhat Walkable,,,87.0,Very Bikeable,1
+Long Beach,97.0,Walker's Paradise,,,88.0,Very Bikeable,1
+Los Angeles,96.0,Walker's Paradise,,,74.0,Very Bikeable,1
+Chicago,98.0,Walker's Paradise,,,85.0,Very Bikeable,1
+Boulder,90.0,Walker's Paradise,,,100.0,Biker's Paradise,1
+San Jose,98.0,Walker's Paradise,,,92.0,Biker's Paradise,1
+Burlington,96.0,Walker's Paradise,,,85.0,Very Bikeable,1
+Pittsburgh,99.0,Walker's Paradise,,,83.0,Very Bikeable,1
+Miami,99.0,Walker's Paradise,,,83.0,Very Bikeable,1
+Santa Barbara,99.0,Walker's Paradise,,,95.0,Biker's Paradise,1
+Sacramento,98.0,Walker's Paradise,,,99.0,Biker's Paradise,1
+Portland,99.0,Walker's Paradise,,,98.0,Biker's Paradise,1
+West Palm Beach,98.0,Walker's Paradise,,,97.0,Biker's Paradise,1
+Everett,95.0,Walker's Paradise,,,78.0,Very Bikeable,1
+Tacoma,84.0,Very Walkable,,,64.0,Bikeable,1
+Baltimore,98.0,Walker's Paradise,,,81.0,Very Bikeable,1
+New Orleans,97.0,Walker's Paradise,,,92.0,Biker's Paradise,1
+Charlotte,97.0,Walker's Paradise,,,50.0,Bikeable,1
+Minneapolis,93.0,Walker's Paradise,,,86.0,Very Bikeable,1
+Eugene,97.0,Walker's Paradise,,,100.0,Biker's Paradise,1
+San Diego,97.0,Walker's Paradise,,,81.0,Very Bikeable,1
+Bellingham,97.0,Walker's Paradise,,,97.0,Biker's Paradise,1
+Atlanta,98.0,Walker's Paradise,,,75.0,Very Bikeable,1
+Denver,96.0,Walker's Paradise,,,96.0,Biker's Paradise,1
+Saint Paul,95.0,Walker's Paradise,,,76.0,Very Bikeable,1
+Birmingham,96.0,Walker's Paradise,,,,,1
+Asheville,90.0,Walker's Paradise,,,58.0,Bikeable,1
+Fort Myers,79.0,Very Walkable,,,59.0,Bikeable,1
+Indianapolis,99.0,Walker's Paradise,,,99.0,Biker's Paradise,1
+Jacksonville,93.0,Walker's Paradise,,,56.0,Bikeable,1
+Buffalo,95.0,Walker's Paradise,,,88.0,Very Bikeable,1
+Olympia,93.0,Walker's Paradise,,,99.0,Biker's Paradise,1
+Saint Petersburg,,,,,,,2
+Austin,90.0,Walker's Paradise,,,89.0,Very Bikeable,1
+Rochester,85.0,Very Walkable,,,76.0,Very Bikeable,1
+Orlando,97.0,Walker's Paradise,,,83.0,Very Bikeable,1
+Peoria,82.0,Very Walkable,,,52.0,Bikeable,1
+Cleveland,94.0,Walker's Paradise,,,44.0,Somewhat Bikeable,1
+Raleigh,95.0,Walker's Paradise,,,94.0,Biker's Paradise,1
+Arlington,85.0,Very Walkable,,,78.0,Very Bikeable,1
+Saint Louis,87.0,Very Walkable,,,65.0,Bikeable,1
+Milwaukee,99.0,Walker's Paradise,,,84.0,Very Bikeable,1
+Nashville,90.0,Very Walkable,,,77.0,Very Bikeable,1
+Tampa,86.0,Very Walkable,,,67.0,Bikeable,1
+Virginia Beach,85.0,Very Walkable,,,68.0,Bikeable,1
+Syracuse,92.0,Walker's Paradise,,,72.0,Very Bikeable,1
+Tallahassee,73.0,Very Walkable,,,71.0,Very Bikeable,1
+Bakersfield,78.0,Very Walkable,,,54.0,Bikeable,1
+Ann Arbor,99.0,Walker's Paradise,,,93.0,Biker's Paradise,1
+Las Vegas,74.0,Very Walkable,,,58.0,Bikeable,1
+Columbus,82.0,Very Walkable,,,84.0,Very Bikeable,1
+Spokane,99.0,Walker's Paradise,,,77.0,Very Bikeable,1
+Memphis,94.0,Walker's Paradise,,,90.0,Biker's Paradise,1
+Columbia,27.0,Car-Dependent,,,,,1
+Salem,91.0,Walker's Paradise,,,86.0,Very Bikeable,1
+Fort Wayne,91.0,Walker's Paradise,,,70.0,Very Bikeable,1
+Dayton,91.0,Walker's Paradise,,,85.0,Very Bikeable,1
+Kansas City,92.0,Walker's Paradise,,,69.0,Bikeable,1
+Fort Worth,92.0,Walker's Paradise,,,82.0,Very Bikeable,1
+Fayetteville,86.0,Very Walkable,,,58.0,Bikeable,1
+Richmond,87.0,Very Walkable,,,73.0,Very Bikeable,1
+Greensboro,86.0,Very Walkable,,,52.0,Bikeable,1
+Dallas,93.0,Walker's Paradise,,,74.0,Very Bikeable,1
+Albuquerque,97.0,Walker's Paradise,,,91.0,Biker's Paradise,1
+Phoenix,97.0,Walker's Paradise,,,57.0,Bikeable,1
+Gainesville,95.0,Walker's Paradise,,,100.0,Biker's Paradise,1
+Grand Rapids,98.0,Walker's Paradise,,,58.0,Bikeable,1
+Tucson,78.0,Very Walkable,,,98.0,Biker's Paradise,1
+Madison,98.0,Walker's Paradise,,,98.0,Biker's Paradise,1
+Chattanooga,84.0,Very Walkable,,,96.0,Biker's Paradise,1
+Fresno,88.0,Very Walkable,,,87.0,Very Bikeable,1
+Wichita,74.0,Very Walkable,,,74.0,Very Bikeable,1
+Salt Lake City,88.0,Very Walkable,,,91.0,Biker's Paradise,1
+Detroit,99.0,Walker's Paradise,,,64.0,Bikeable,1
+Tulsa,78.0,Very Walkable,,,63.0,Bikeable,1
+Cincinnati,98.0,Walker's Paradise,,,57.0,Bikeable,1
+Lubbock,72.0,Very Walkable,,,46.0,Somewhat Bikeable,1
+Des Moines,92.0,Walker's Paradise,,,61.0,Bikeable,1
+Houston,84.0,Very Walkable,,,64.0,Bikeable,1
+Oklahoma City,82.0,Very Walkable,,,81.0,Very Bikeable,1
+Knoxville,79.0,Very Walkable,,,50.0,Bikeable,1
+Springfield,82.0,Very Walkable,,,70.0,Very Bikeable,1
+Vancouver,99.0,Walker's Paradise,,,85.0,Very Bikeable,1
+Toledo,97.0,Walker's Paradise,,,,,1
+Little Rock,57.0,Somewhat Walkable,,,45.0,Somewhat Bikeable,1
+Louisville,93.0,Walker's Paradise,,,79.0,Very Bikeable,1
+Reno,,,,,,,2
+Huntsville,78.0,Very Walkable,,,64.0,Bikeable,1
+Lexington,95.0,Walker's Paradise,,,84.0,Very Bikeable,1
+Boise,93.0,Walker's Paradise,,,99.0,Biker's Paradise,1
+El Paso,96.0,Walker's Paradise,,,51.0,Bikeable,1
+San Antonio,97.0,Walker's Paradise,,,76.0,Very Bikeable,1
